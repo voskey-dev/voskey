@@ -5,7 +5,6 @@
 
 import * as Misskey from 'misskey-js';
 import { hemisphere } from '@@/js/intl-const.js';
-import { DEFAULT_EMOJIS } from '@@/js/const.js';
 import { prefersReducedMotion } from '@@/js/config.js';
 import { definePreferences } from './manager.js';
 import type { Theme } from '@@/js/theme.js';
@@ -344,6 +343,9 @@ export const PREF_DEF = definePreferences({
 			disableUrlPreview: false,
 			code: false,
 		} as DataSaverStore,
+	},
+	autoplayEmbededPlayerOfUrlPreview: {
+		default: true,
 	},
 	hemisphere: {
 		default: hemisphere as 'N' | 'S',
